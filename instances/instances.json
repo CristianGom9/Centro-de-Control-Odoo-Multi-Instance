@@ -1,0 +1,57 @@
+[
+  {
+    "key": "seguridad_superior",
+    "name": "Seguridad Superior",
+    "url": "https://seguridadsuperior.avancyserp.com",
+    "db": "seguridadsuperior"
+  },
+  {
+    "key": "seguridad_anubis",
+    "name": "Seguridad Anubis",
+    "url": "https://seguridadanubis.avancyserp.com",
+    "db": "seguridadanubis"
+  },
+  {
+    "key": "house_depot",
+    "name": "House Depot",
+    "url": "https://housedepot.avancyserp.com",
+    "db": "housedepot"
+  },
+  {
+    "key": "seguridad_2000",
+    "name": "Seguridad 2000",
+    "url": "https://seguridad2000.avancyserp.com",
+    "db": "seguridad2000"
+  },
+  {
+    "key": "vasco",
+    "name": "Vasco",
+    "url": "https://vascosecurity.avancyserp.com",
+    "db": "vascosecurity"
+  },
+  {
+    "key": "tressoles",
+    "name": "tressoles",
+    "url": "https://tressoles.avancyserp.com",
+    "db": "tressoles"
+  },
+  {
+    "key": "hseq",
+    "name": "Hseq",
+    "url": "https://hseqsecurity.avancyserp.com",
+    "db": "hseqsecurity"
+  },
+  {
+    "key": "focus_electronic",
+    "name": "Focus electronic",
+    "url": "https://focuselectronic.avancyserp.com",
+    "db": "focuselectronic"
+  },
+  {
+    "key": "epol",
+    "name": "Epol",
+    "url": "https://epol.avancyserp.com",
+    "db": "epol"
+  }
+]
+
